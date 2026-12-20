@@ -13,17 +13,39 @@ I love the world of robotics, with my two main interests being **autonomy / navi
 
 I also love making and eating food, especially Korean food!
 
+## Favorite Projects
+
+{% include base_path %}
+
+{% assign projects = site.portfolio | sort: "path" | limit: 3 %}
+
+<table>
+  <tr>
+    {% for post in projects %}
+      <td align="center" width="33%">
+        <a href="{{ base_path }}{{ post.url }}">
+          {% if post.header.teaser %}
+            <img src="{{ post.header.teaser | prepend: base_path }}"
+                 alt="{{ post.title }}"
+                 width="280">
+          {% endif %}
+        </a>
+        <br>
+        <b>
+          <a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
+        </b>
+        <br>
+        {{ post.date_label }}
+      </td>
+    {% endfor %}
+  </tr>
+</table>
+
+
 ## Education
 
-
-### UC San Diego
------
-*B.S. Computer Science*, **Expected 2029**
-
-### Fullerton College
------
-*Coursework in Computer Science*, **Fall 2025 - Spring 2026**
-
-### Irvine Valley College
------
-*Coursework in Computer Science*, **Spring 2025**
+| College | Major | Date |
+| --- | --- | --- |
+| [UC San Diego](https://ucsd.edu/) | *B.S. Computer Science* | **Expected 2029** |
+| [Irvine Valley College](https://www.ivc.edu/) | *Coursework in Computer Science* | **Spring 2025** |
+| [Fullerton College](https://www.fullcoll.edu/) | *Coursework in Computer Science* | **Fall 2025 - Spring 2026** |
