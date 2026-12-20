@@ -7,6 +7,10 @@ redirect_from:
   - /about.html
 ---
 
+**Hello! Welcome to my website**
+
+![bmo-dancing](/images/bmo-dancing.gif)
+
 I'm a Computer Science major at **[UC San Diego](https://www.ucsd.edu/)**, expected 2029.
 
 I love the world of robotics, with my two main interests being **autonomy / navigation software** and **embedded systems**.
