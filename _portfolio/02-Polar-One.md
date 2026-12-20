@@ -2,7 +2,9 @@
 title: "Polar One"
 date_label: "June 2026"
 github: "https://github.com/awesomeyooner/Polar-One"
-excerpt: "ROS 2 Enabled RC Car<br/><img src='/images/portfolio/polar-one/ISO_irl_switch.png' style='width: 500px; height: auto;'>"
+header:
+    teaser: "/images/portfolio/polar-one/ISO_irl_switch.png"
+excerpt: "ROS 2 Enabled RC Car"
 collection: portfolio
 ---
 

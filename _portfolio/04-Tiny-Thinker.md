@@ -2,7 +2,9 @@
 title: "Tiny Thinker"
 date_label: "Feb. 2026"
 github: "https://github.com/awesomeyooner/Tiny-Thinker"
-excerpt: "STM32F4 Breakout Board<br/><img src='/images/portfolio/tiny-thinker/TopDown_IRL.jpg' style='width: 500px; height: auto;'>"
+header:
+    teaser: "/images/portfolio/tiny-thinker/TopDown_IRL.jpg"
+excerpt: "STM32F4 Breakout Board"
 collection: portfolio
 ---
 

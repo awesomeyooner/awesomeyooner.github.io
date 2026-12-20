@@ -7,6 +7,8 @@
   {% assign teaser = site.teaser %}
 {% endif %}
 
+{% assign entry_type = include.type | default: 'list' %}
+
 {% if post.id %}
   {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
 {% else %}
@@ -15,17 +17,6 @@
 
 <div class="{{ include.type | default: "list" }}__item">
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    {% if include.type == "grid" and teaser %}
-      <div class="archive__item-teaser">
-        <img src=
-          {% if teaser contains "://" %}
-            "{{ teaser }}"
-          {% else %}
-            "{{ teaser | prepend: "/images/" | prepend: base_path }}"
-          {% endif %}
-          alt="">
-      </div>
-    {% endif %}
 
     <h2 class="archive__item-title" itemprop="headline">
       {% if post.link %}
@@ -101,6 +92,22 @@
             </a>
           </strong>
         </p>
+      </div>
+    {% endif %}
+
+    {% if entry_type == 'list' and teaser %}
+      <div class="archive__item-teaser">
+        <img src=
+          {% if teaser contains "://" %}
+            "{{ teaser }}"
+          {% else %}
+            "{{ teaser | prepend: base_path }}"
+          {% endif %}
+          alt=""> 
+
+          <!-- "{{ teaser | prepend: "/images/" | prepend: base_path }}" -->
+
+          <!-- <img src='/images/portfolio/polar-one/ISO_irl_switch.png' style='width: 500px; height: auto;'> -->
       </div>
     {% endif %}
 

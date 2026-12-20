@@ -2,7 +2,9 @@
 title: "PSD-17 Development Board"
 date_label: "June 2026"
 github: "https://github.com/awesomeyooner/PSD-17DB"
-excerpt: "FOC Motor Controller for NEMA 17 Stepper Motors<br/><img src='/images/portfolio/psd17-db/IRL-tinythinker-side.JPG' style='width: 500px; height: auto;'>"
+header:
+    teaser: "/images/portfolio/psd17-db/IRL-tinythinker-side.JPG"
+excerpt: "FOC Motor Controller for NEMA 17 Stepper Motors"
 collection: portfolio
 ---
 

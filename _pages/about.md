@@ -17,7 +17,8 @@ I also love making and eating food, especially Korean food!
 
 {% include base_path %}
 
-{% assign projects = site.portfolio | sort: "path" | limit: 3 %}
+<!-- {% assign projects = site.portfolio | sort: "path" | slice: 0, 3 %} -->
+{% assign featured_projects = "02-Polar-One.md,03-PSD17-Devboard.md,04-Tiny-Thinker.md" | split: "," %}
 
 <table>
   <tr>

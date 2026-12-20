@@ -2,7 +2,9 @@
 title: "AS5047P Breakout Board"
 date_label: "Feb. 2026"
 github: "https://github.com/awesomeyooner/AS5047-Devboard"
-excerpt: "ASP5047P Magnetic Encoder Breakout Board<br/><img src='/images/portfolio/as5047p/top-down-back.JPG' style='width: 500px; height: auto;'>"
+header:
+    teaser: "/images/portfolio/as5047p/top-down-back.JPG"
+excerpt: "ASP5047P Magnetic Encoder Breakout Board"
 collection: portfolio
 ---
 

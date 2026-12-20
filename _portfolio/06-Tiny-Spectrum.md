@@ -2,7 +2,9 @@
 title: "Tiny Spectrum"
 date_label: "July 2026"
 github: "https://github.com/awesomeyooner/Tiny-Spectrum"
-excerpt: "RGB LED Lamp<br/><img src='/images/portfolio/tiny-spectrum/ISO-on-rainbow.png' style='width: 500px; height: auto;'>"
+header:
+    teaser: "/images/portfolio/tiny-spectrum/ISO-on-rainbow.png"
+excerpt: "RGB LED Lamp"
 collection: portfolio
 ---
 
