@@ -34,13 +34,53 @@ layout: default
           <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{{ page.modified | date: "%B %d, %Y" }}</time></p>
         {% endif %}
         
-        {% if page.collection == 'teaching' %}
-          <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% if page.collection == 'portfolio' %}
+          {% if page.date_label or page.github %}
+            <p class="page__date">
+              {% if page.date_label %}
+                <strong>
+                  <i class="fa fa-fw fa-calendar" aria-hidden="true"></i>
+                  Date:
+                </strong>
+                {{ page.date_label }}
+              {% endif %}
+
+              {% if page.github %}
+                {% if page.date_label %}&nbsp;|&nbsp;{% endif %}
+                <a href="{{ page.github }}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style="color: #0366d6;">
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                  View on GitHub
+                </a>
+              {% endif %}
+            </p>
+          {% endif %}
+
+        {% elsif page.collection == 'teaching' %}
+          <p>
+            {{ page.type }}, <i>{{ page.venue }}</i>,
+            {{ page.date | default: "1900-01-01" | date: "%Y" }}
+          </p>
+
         {% elsif page.venue and page.date %}
-          <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+          <p>
+            Published in <i>{{ page.venue }}</i>,
+            {{ page.date | date: "%Y" }}
+          </p>
+
         {% elsif page.date %}
-          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
-        {% endif %}    
+          <p class="page__date">
+            <strong>
+              <i class="fa fa-fw fa-calendar" aria-hidden="true"></i>
+              {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}
+            </strong>
+            <time datetime="{{ page.date | date_to_xmlschema }}">
+              {{ page.date | date: "%B %d, %Y" }}
+            </time>
+          </p>
+        {% endif %}
         </header>
       {% endunless %}
 
@@ -64,7 +104,8 @@ layout: default
         {% include page__taxonomy.html %}
       </footer>
 
-      {% if page.share %}{% include social-share.html %}{% endif %}
+      <!-- Don't add the share stuff -->
+      <!-- {% if page.share %}{% include social-share.html %}{% endif %} -->
 
       {% include post_pagination.html %}
     </div>
