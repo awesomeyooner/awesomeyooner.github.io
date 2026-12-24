@@ -3,7 +3,7 @@ title: "Polar Two"
 date_label: "Dec 2026"
 github: "https://github.com/awesomeyooner/Polar-Two"
 header:
-    teaser: "/images/portfolio/polar-two/polar-two/featured.png"
+    teaser: "/images/portfolio/polar-two/polar-two/teaser.png"
 excerpt: "ROS 2 Differential Drive Robot"
 collection: portfolio
 ---
